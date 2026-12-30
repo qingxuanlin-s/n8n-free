@@ -1,3 +1,3 @@
-FROM n8nio/n8n:3.8.2
+FROM n8nio/n8n:2.50.21
 
 USER node
